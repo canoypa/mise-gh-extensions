@@ -15,11 +15,11 @@ run = "stylua metadata.lua hooks/ lib/ types/"
 
 [tasks.lint]
 description = "Lint Lua scripts and GitHub Actions using hk"
-run = "hk check"
+run = "hk check --all"
 
 [tasks.lint-fix]
 description = "Fix linting issues"
-run = "hk fix"
+run = "hk fix --all"
 
 [tasks.ci]
 description = "Run all CI checks"
