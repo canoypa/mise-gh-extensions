@@ -1,0 +1,13 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>canoypa/renovate-config", "customManagers:githubActionsVersions"],
+  "packageRules": [
+    {
+      "description": "Automerge non-major updates",
+      // Every dependency is a development or CI tool and none of them reaches
+      // plugin users, so a passing CI is enough to merge.
+      "matchUpdateTypes": ["minor", "patch", "digest"],
+      "automerge": true
+    }
+  ]
+}
