@@ -27,4 +27,4 @@ A mise package plugin that manages GitHub CLI extensions declared as `"gh:OWNER/
 
 ## Repository
 
-Pin GitHub Actions by commit SHA with the version in a trailing comment.
+Reference GitHub Actions by version tag. `.github/workflows/actions.lock` pins their commits, so run `gh actions-lock` after changing a `uses:` line.
